@@ -1,19 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f97316">
+    <title>Помаранч — інтернет-магазин</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
- 
-    
+    <div class="announcement">
+        <p>Безкоштовна доставка від 1500 грн</p>
+        <a href="#delivery">Детальніше <span aria-hidden="true">→</span></a>
+    </div>
 
+    <header class="site-header">
+        <div class="header-main">
+            <a class="brand" href="#home" aria-label="Помаранч — на головну">
+                <span class="brand-mark" aria-hidden="true">п</span>
+                <span class="brand-name">помаранч<span>.</span></span>
+            </a>
 
+            <form class="search" role="search" action="#">
+                <label class="visually-hidden" for="site-search">Пошук товарів</label>
+                <input id="site-search" type="search" placeholder="Що шукаєте?">
+                <button type="submit" aria-label="Шукати">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+                </button>
+            </form>
 
+            <div class="header-actions">
+                <a class="action-link account-link" href="#account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20c.5-3.5 3.2-5.5 7-5.5s6.5 2 7 5.5"></path></svg>
+                    <span>Увійти</span>
+                </a>
+                <a class="action-link cart-link" href="#cart">
+                    <span class="cart-icon-wrap">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+                        <span class="cart-count">2</span>
+                    </span>
+                    <span>Кошик</span>
+                </a>
+            </div>
+        </div>
 
-
+        <nav class="main-nav" aria-label="Головна навігація">
+            <a class="catalog-link" href="#catalog">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                Каталог товарів
+            </a>
+            <div class="nav-links">
+                <a href="#new">Новинки</a>
+                <a href="#sale">Акції</a>
+                <a href="#popular">Популярне</a>
+                <a href="#delivery">Доставка й оплата</a>
+                <a href="#contacts">Контакти</a>
+            </div>
+        </nav>
+    </header>
 
     
 </body>
